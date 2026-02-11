@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@react-google-maps/api": "^2.20.8",
-    "axios": "^1.6.2",
+    "axios": "^1.13.5",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.294.0",
     "react": "^18.2.0",
